@@ -1,1 +1,1 @@
-import{l as e,o as t,t as n}from"./dist-D25irxed.mjs";import{rm as r}from"node:fs/promises";for(let i of[`work`,`roots`]){let a=t(i);if(!a)continue;let o=await n.tryPromise(()=>r(a,{recursive:!0,force:!0}));o.isErr()&&e(o.error)}export{};
+import{ae as e,getState as t,setFailed as n}from"./dist-ba8a04d2.mjs";import{rm as r}from"node:fs/promises";for(let i of[`work`,`roots`]){let a=t(i);if(!a)continue;let o=await e.tryPromise(()=>r(a,{recursive:!0,force:!0}));o.isErr()&&n(o.error)}export{};
